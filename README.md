@@ -72,14 +72,14 @@ An interactive floating-island world where you can explore my journey, projects,
 I enjoy games, imaginative 3D worlds, and experiences that reward curiosity.
 
 <details>
-  <summary>🗝️ You found a hidden area! Click to unlock</summary>
+  <summary>🗝️ You found a hidden area! ⋆ Click to unlock ⋆ </summary>
   <br>
 
   **Achievement unlocked: Curious Explorer ✨**
 
   You didn't have to scroll this far, but you did.
 
-  Thanks for taking the long way around!
+  Thanks for taking the long way around ★
 </details>
 
 ### 🔗 Find Me
@@ -89,5 +89,5 @@ I enjoy games, imaginative 3D worlds, and experiences that reward curiosity.
 ---
 
 <p align="center">
-  <sub>GAME SAVED ♡ Thanks for exploring my little corner of GitHub.</sub>
+  <sub>GAME SAVED ✦ Thanks for exploring my little corner of GitHub.</sub>
 </p>
