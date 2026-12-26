@@ -30,7 +30,7 @@
 
 **Web Development:** `HTML` `CSS` `JavaScript` `Flask` `Bootstrap`
 
-**Libraries & Tools:** `Pandas` `NumPy` `Scikit-learn` `FAISS` `Git` `GitHub`
+**Libraries & Tools:** `Pandas` `NumPy` `Scikit-learn` `FAISS` `Jupyter Notebook` `Git` `GitHub`
 
 **Special Interests:** `AI` `Computer Graphics` `OpenGL` `Virtual Reality`
 
